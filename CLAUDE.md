@@ -49,7 +49,7 @@ dist/                   # Build output (tsdown): index.mjs (ESM), index.cjs (CJS
 - **Dual output**: tsdown compiles to both CommonJS (`dist/index.cjs`) and ES Modules (`dist/index.mjs`), with type declarations
 - **ESM-first**: package type is `module`, tests run with `NODE_OPTIONS=--experimental-vm-modules`
 - **Package runner**: use `pnpx` instead of `npx`
-- **Node version**: 24 (see `.node-version`)
+- **Node version**: 26 (see `.node-version`)
 - **Lookup functions**: `getMarketplaceById`, `getMarketplaceByCode`, `getMarketplaceByDomain` — all return `undefined` for unknown inputs
 - **Derived types**: `marketplaces.ts` holds the data as `as const satisfies readonly Marketplace[]`, from which `MarketplaceCode`, `MarketplaceId`, `MarketplaceRegion` and `MarketplaceDomain` are derived. `MarketplaceCode`/`MarketplaceDomain` only cover entries having a `domain`
 - **Overloads**: each lookup has a literal overload returning `Marketplace` and a `string` overload returning `Marketplace | undefined`; keep them in that order and cover changes in `tests/index.test-d.ts`
