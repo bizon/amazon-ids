@@ -39,13 +39,13 @@
     "@swc/jest": "^0.2.39",
     "@tsconfig/node26": "^26.0.2",
     "@types/node": "^26.6.11",
-    "eslint-config-xo-bizon": "^4.5.0",
+    "eslint-config-xo-bizon": "^5.4.0",
     "jest": "^30.5.2",
     "jest-junit": "^17.0.0",
     "semantic-release": "^26.0.1",
     "tsdown": "^0.23.7",
     "typescript": "^6.0.3",
-    "xo": "^4.0.0"
+    "xo": "^5.0.1"
   },
   "keywords": [
     "amazon",
